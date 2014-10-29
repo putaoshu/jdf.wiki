@@ -2,7 +2,7 @@
 
 ## 关于jdf
 
-* jdf为前端开发集成解决方案:
+* jdf为jd前端开发集成解决方案
 * 目的是合理，快速和高效的解决前端开发中的工程和项目问题；
 * 核心提供了前端开发必备的基础的UI和业务组件，并集成调试，构建，布署，代码生成，文档生成，编辑器插件等一系列开发工具；
 * 同时提供了前端模块的安装，下载，发布，提交，预览．
@@ -42,68 +42,70 @@
 	* npm install jdf **-g**
 
 ## 示例演示
-* [示例安装](demo.html#示例安装)
-* [示例演示](demo.html#示例演示)
+* [示例安装](demo#示例安装)
+* [示例演示](demo#示例演示)
 
 ## 开发流程
-* [新建工程目录](dev.html#新建工程目录)
-* [项目开发](dev.html#项目开发)
-* [项目本地调试](dev.html#项目本地调试)
-* [项目输出](dev.html#项目输出)
-* [项目联调和发布](dev.html#项目联调和发布)
-* [项目备份](dev.html#项目备份)
-* [工作流程对比](compare.html)
+* [新建工程目录](dev#新建工程目录)
+* [项目开发](dev#项目开发)
+* [项目本地调试](dev#项目本地调试)
+* [项目输出](dev#项目输出)
+* [项目联调和发布](dev#项目联调和发布)
+* [项目备份](dev#项目备份)
+* [工作流程对比](compare)
 
 ## 方案规范
-* [项目目录规范](dir.html#项目目录规范)
+* [项目目录规范](dir#项目目录规范)
 	* 项目目录
 	* 输出目录
 	* 上线目录
-* [ui和unit组件目录规范](dir.html#ui和unit组件目录规范)
+* [ui和unit组件目录规范](dir#ui和unit组件目录规范)
 	* ui和unit目录
-* [widget目录规范](dir.html#widget目录规范)
+* [widget目录规范](dir#widget目录规范)
 	* widget目录
 	* widget目录细化	
 
 ## widget组件
-*  [生态圈](widget.html#生态圈)
-*  [widget定义](widget.html#widget定义)
-*  [组成形式](widget.html#组成形式)
-*  [引用方法](widget.html#引用方法)
-*  [开发目录](widget.html#开发目录)
-*  [页面输出](widget.html#页面输出)
-*  [编译输出](widget.html#编译输出)
-*  [相关命令](widget.html#相关命令)
+*  [生态圈](widget#生态圈)
+*  [widget定义](widget#widget定义)
+*  [组成形式](widget#组成形式)
+*  [引用方法](widget#引用方法)
+*  [开发目录](widget#开发目录)
+*  [页面输出](widget#页面输出)
+*  [编译输出](widget#编译输出)
+*  [相关命令](widget#相关命令)
 
 ## js组件
-* [组件类型](js.html#组件类型)
-* [组件写法](js.html#组件写法)
-* [引用方法](js.html#引用方法)
-* [公共base引用](js.html#公共base引用)
-* [页面头尾初始化](js.html#页面头尾初始化)
-* [本地调试](js.html#本地调试)
-* [最佳实践](js.html#最佳实践)
-* [依赖管理方案](depend.html)
+* [组件类型](js#组件类型)
+* [组件写法](js#组件写法)
+* [引用方法](js#引用方法)
+* [公共base引用](js#公共base引用)
+* [页面头尾初始化](js#页面头尾初始化)
+* [本地调试](js#本地调试)
+* [最佳实践](js#最佳实践)
+* [依赖管理方案](depend)
 
 ##vm模板
-* [设计原则](vm.html#设计原则)
-* [velocity模板引挚](vm.html#velocity模板引挚)
-* [目录结构](vm.html#目录结构)
-* [引用方法](vm.html#引用方法)
-* [velocity基本语法](vm.html#velocity基本语法)
-* [velocity语法详解](vm.html#velocity语法详解)
-* [数据源举例](vm.html#数据源举例)
+* [设计原则](vm#设计原则)
+* [velocity模板引挚](vm#velocity模板引挚)
+* [目录结构](vm#目录结构)
+* [引用方法](vm#引用方法)
+* [velocity基本语法](vm#velocity基本语法)
+* [velocity语法详解](vm#velocity语法详解)
+* [数据源举例](vm#数据源举例)
 
 ##集成工具使用
-* [LiveReload自动刷新浏览器](livereload.html)
-* [cssslint](tool_cssslint.html)
-* [csssprite图片合并](tool_csssprite.html)
+* [LiveReload自动刷新浏览器](livereload)
+* [csssprite图片合并](tool_csssprite)
+* [cssslint](tool_cssslint)
+* [jslint](tool_jslint)
+* [htmllint](tool_htmllint)
 
 ## 配置API
-* [配置API](config.html)
+* [配置API](config)
 
 ## 命令手册
-* [命令手册](api.html)
+* [命令手册](api)
 
 ## 编译器插件
 * [Sublime Text2 插件](https://sublime.wbond.net/packages/Jdf%20-%20Tool)
